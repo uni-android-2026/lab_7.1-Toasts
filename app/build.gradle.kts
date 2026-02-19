@@ -9,7 +9,7 @@ android {
     defaultConfig {
         applicationId = "su.ioplock.toasts"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 29
         versionCode = 1
         versionName = "1.0"
 
