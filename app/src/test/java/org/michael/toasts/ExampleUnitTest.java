@@ -1,4 +1,4 @@
-package su.ioplock.toasts;
+package org.michael.toasts;
 
 import org.junit.Test;
 

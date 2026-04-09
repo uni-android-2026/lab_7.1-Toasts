@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "su.ioplock.toasts"
+    namespace = "org.michael.toasts"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "su.ioplock.toasts"
+        applicationId = "org.michael.toasts"
         minSdk = 24
         targetSdk = 29
         versionCode = 1
